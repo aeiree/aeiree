@@ -6,7 +6,7 @@
 ```text
 +----------------------------------------------------------------------+
 | [eri reilly]                                                         |
-| role = software engineer                                             |
+| role = ai engineer                                                   |
 | focus = full-stack systems · applied ai · infrastructure             |
 | education = rutgers university — cs + marketing                      |
 | website = aeiree.com                                                 |
@@ -23,11 +23,11 @@
 | - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  |
 | [public github stats]                                                |
 | repositories = 1                                                     |
-| commits = 16                                                         |
-| + / - = +11,130 / -8,093                                             |
+| commits = 17                                                         |
+| + / - = +11,139 / -8,102                                             |
 | lines of code = 2,458                                                |
 | - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  |
-| next scheduled slot = 2026-12-21 12:00 est                           |
+| next scheduled slot = 2026-12-22 00:00 est                           |
 +----------------------------------------------------------------------+
 ```
 
